@@ -1,0 +1,29 @@
+name: thigiuaky
+description: "A new Flutter project for News App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- THƯ VIỆN BỔ SUNG ---
+  http: ^1.1.0        # Để gọi API lấy tin tức
+  provider: ^6.1.1    # Để quản lý trạng thái (Yêu thích, Tìm kiếm, Dark Mode)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Đảm bảo đường dẫn này khớp với thư mục chứa ảnh của bạn
+  assets:
+    - assets/images/
